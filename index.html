@@ -3,126 +3,524 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Helmi Tubaila builds full-stack business systems, AI-assisted automation, and Python data pipelines. Based in Palestine, working worldwide.">
-  <title>Helmi Tubaila — Software & Data</title>
-  <link rel="stylesheet" href="./styles.css?v=7">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Helmi Tubaila — Software developer and data analyst in Palestine building business systems, AI-assisted automation, and Python data pipelines.">
+  <meta property="og:title" content="Helmi Tubaila — Software & Data">
+  <meta property="og:description" content="Business software, workflow automation, and data analysis by Helmi Tubaila.">
+  <title>Helmi Tubaila — Software &amp; Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=8">
   <script defer src="./script.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header" id="top">
-    <nav class="nav" aria-label="Main navigation">
-      <a class="nav-brand" href="#top">Helmi Tubaila</a>
-      <div class="nav-links">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Helmi Tubaila home">
+        <span class="brand-mark" aria-hidden="true">HT</span>
+        <span class="brand-name">Helmi Tubaila</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
         <a href="#work">Work</a>
+        <a href="#capabilities">Toolkit</a>
+        <a href="#experience">Experience</a>
         <a href="#about">About</a>
-        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="./assets/Helmi-Tubaila-CV.pdf" download>CV <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-primary btn-sm" href="#contact">Let’s talk</a>
       </div>
-    </nav>
+    </div>
   </header>
+
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-text">
-        <h1 id="hero-title">Messy workflows.<br>Clear systems.</h1>
-        <p>I’m Helmi Tubaila — I build full-stack web tools, AI-assisted automation, and Python data pipelines that turn daily chaos into decisions.</p>
-        <div class="hero-actions"><a href="#work">See selected work <span aria-hidden="true">↗</span></a><a href="#contact">Let’s talk <span aria-hidden="true">→</span></a></div>
-      </div>
-      <div class="hero-image" aria-label="Illustrated portrait of Helmi Tubaila">
-        <figure class="hero-person hero-person-helmi"><img src="./assets/helmi-illustration.png" alt="Illustrated portrait of Helmi Tubaila"><figcaption><b>HELMI TUBAILA</b><span>Software &amp; Data</span></figcaption></figure>
-      </div>
-    </section>
-
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="work-intro">
-        <p>SELECTED WORK</p>
-        <h2 id="work-title">Work, in detail.</h2>
-        <p>Selected projects across business systems and data analysis. Interface previews are illustrations of the documented features.</p>
-      </div>
-      <article class="case case-sales real-case" aria-labelledby="sales-title">
-        <div class="case-center">
-          <p class="case-kicker">01 / CLIENT PROJECT · BUSINESS SYSTEMS</p>
-          <h3 id="sales-title">Sales Manager.<br>From orders to answers.</h3>
-          <p class="case-desc">A sales and accounting system built for daily retail operations. Arabic orders from text or images flow through an AI-assisted Telegram bot into a React dashboard for customer accounts, debts, invoices and profitability reporting.</p>
-          <div class="project-tags"><span>Order capture</span><span>Sales &amp; accounting</span><span>Profitability</span></div>
-        </div>
-        <div class="product-scene sales-scene" aria-label="Illustrative Sales Manager interface based on the documented project">
-          <div class="sales-chat" aria-hidden="true"><div class="sales-chat-head"><span>✦</span><b>Sales bot</b></div><div class="sales-message">Arabic order text<br>or product image</div><div class="sales-reply">Order details ready for review ↗</div></div>
-          <div class="project-window sales-window">
-            <div class="project-window-top"><i></i><i></i><i></i><strong>Sales Manager / interface preview</strong></div>
-            <div class="sales-preview">
-              <aside><b>Sales<br>Manager<span>.</span></b><span class="active">Overview</span><span>Orders</span><span>Customers</span><span>Accounts &amp; debts</span><span>Invoices</span></aside>
-              <div class="sales-preview-main"><small>RETAIL OPERATIONS</small><h4>One place for the day’s work.</h4><div class="sales-stat-row"><div>Orders<span>Review &amp; manage</span></div><div>Accounts<span>Customers &amp; debts</span></div><div>Profit<span>Operational reporting</span></div></div><div class="sales-preview-bottom"><div><b>Order workflow</b><span>Capture</span><span>Review</span><span>Invoice</span></div><div><b>Profitability view</b><div class="sales-mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Developer &amp; Data Analyst · Nablus, Palestine</p>
+          <h1 id="hero-title">I turn messy workflows into <span>clear systems.</span></h1>
+          <p class="hero-lead">
+            I’m <strong>Helmi Tubaila</strong> — an MIS graduate building full-stack operational web apps, AI-assisted automation, and Python data pipelines that help teams run smoother and decide with evidence.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-secondary" href="./assets/Helmi-Tubaila-CV.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="hero-meta">
+            <div>
+              <dt>Current Role</dt>
+              <dd>Junior Developer &amp; AI Specialist · Tahaqaq</dd>
             </div>
-          </div>
-        </div>
-        <div class="case-bar sales-bar"><span><span class="bar-mark sales-mark">01</span> Sales Manager</span><span>React · Node.js · Gemini · Google Cloud</span><span class="case-status">Client project</span></div>
-      </article>
-      <article class="case case-white real-case" aria-labelledby="exam-title">
-        <div class="case-center">
-          <p class="case-kicker">02 / UNIVERSITY OPERATIONS</p>
-          <h3 id="exam-title">Exam schedules,<br>without the spreadsheet maze.</h3>
-          <p class="case-desc">A university exam scheduling prototype that imports student, course and room data from Excel, builds a timetable and helps review room allocation and scheduling conflicts.</p>
-          <div class="project-tags"><span>Scheduling</span><span>Excel import &amp; export</span><span>Conflict review</span></div>
-        </div>
-        <div class="product-scene exam-scene" aria-label="Illustrative interface based on documented features">
-          <div class="project-window">
-            <div class="project-window-top"><i></i><i></i><i></i><strong>Exam scheduling / interface preview</strong></div>
-            <div class="exam-preview">
-              <aside><b>Exam planner</b><span class="active">Schedule</span><span>Room allocation</span><span>Student view</span><span>Conflicts</span><span>Export to Excel</span></aside>
-              <div class="exam-preview-main"><small>PLAN AND REVIEW</small><h4>Build a clearer exam timetable.</h4><div class="exam-preview-controls"><span>Import Excel data</span><span>Set dates &amp; rooms</span><span>Generate schedule</span></div><div class="exam-preview-grid"><div><b>Day 01</b><span>Time slot</span><span>Exams &amp; rooms</span></div><div><b>Day 02</b><span>Time slot</span><span>Exams &amp; rooms</span></div><div><b>Day 03</b><span>Time slot</span><span>Exams &amp; rooms</span></div></div><p>Inspect conflicts before exporting the result.</p></div>
+            <div>
+              <dt>Core Focus</dt>
+              <dd>React, Node.js, Python &amp; Data Pipelines</dd>
             </div>
-          </div>
+            <div>
+              <dt>Education</dt>
+              <dd>B.Sc. MIS · An-Najah National University</dd>
+            </div>
+          </dl>
         </div>
-        <div class="case-bar"><span><span class="bar-mark">02</span> Exam scheduling</span><span>HTML · JavaScript · Excel data</span><a class="case-source" href="https://drive.google.com/drive/folders/19QxYFHviE0UBORYlKW73SlY4woCrT_hp" target="_blank" rel="noopener noreferrer">View source files ↗</a></div>
-      </article>
 
-      <article class="case case-beige real-case" aria-labelledby="store-title">
-        <div class="split-copy">
-          <p class="case-kicker">03 / RETAIL DATA ANALYSIS</p>
-          <h3 id="store-title">A clearer view<br>of store health.</h3>
-          <p>A Streamlit data analysis app for Palestinian technology retailers. It brings together sales, product and customer views, including profitability checks, RFM customer segments and interactive charts. The repository includes sample data for testing.</p>
-          <div class="project-tags"><span>Sales analysis</span><span>Customer segments</span><span>Interactive reporting</span></div>
-        </div>
-        <div class="split-device store-device" aria-label="Illustrative interface based on documented features"><div class="store-screen"><div class="store-screen-top"><b>Store health</b><span>Overview / sample data</span></div><div class="store-screen-body"><small>SALES · PRODUCTS · CUSTOMERS</small><h4>From orders to insight.</h4><div class="store-metrics"><div>Revenue<span>Sales overview</span></div><div>Margin<span>Profitability</span></div><div>RFM<span>Segments</span></div></div><div class="store-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>Explore trends, returns and customer groups.</p></div></div></div>
-        <div class="case-bar beige-bar"><span><span class="bar-mark purple">03</span> Store health analyzer</span><span>Python · Streamlit · Pandas · Plotly</span><a class="case-source" href="https://drive.google.com/drive/folders/1ojFTGE3Hnv2kjaJTwAdy5I4-WF64X9cZ" target="_blank" rel="noopener noreferrer">View source files ↗</a></div>
-      </article>
-
-
-      <div class="case case-blue" id="data">
-        <div class="blue-orbit orbit-one"></div><div class="blue-orbit orbit-two"></div>
-        <div class="blue-content"><p class="case-kicker">04 / ELECTORAL DATA · TAHAQAQ / RASID PALESTINE NETWORK</p><h3>Promises, tracked<br>with evidence.</h3><p>Built Python data pipelines and AI-assisted verification tools for the Electoral Monitor and Electoral Promises Index. The index tracks 1,722 promises to support evidence-based review and reporting.</p><div class="blue-tags"><span>Data pipelines</span><span>Verification</span><span>Institutional reporting</span></div><a class="soft-button" href="#contact">Discuss a data project <span aria-hidden="true">→</span></a></div>
-        <div class="data-illustration" aria-label="Illustrative data analysis cards"><div class="data-card back"><span>RESEARCH WORKFLOW / ILLUSTRATION</span><div class="spark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="data-card front"><span>ELECTORAL PROMISES INDEX</span><strong>1,722<br>promises tracked.</strong><div class="data-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="data-bubble">↗</div></div>
-      </div>
-
-    </section>
-
-    <section class="about" id="about">
-      <p class="section-tag">ABOUT</p>
-      <h2>Systems thinking,<br>hands-on execution.</h2>
-      <p class="about-lead">I’m an MIS-trained software and data specialist based in Palestine, working directly with founders, retailers, and organizations to simplify operations and make data actionable.</p>
-      <div class="about-panel">
-        <div class="about-col">
-          <span>BACKGROUND</span>
-          <h3>Helmi Tubaila</h3>
-          <p>I bridge business processes and engineering — whether that means automating Arabic retail orders through an AI bot, untangling university exam schedules, or building verification pipelines for large public datasets.</p>
-        </div>
-        <div class="about-col">
-          <span>CORE STACK &amp; TOOLS</span>
-          <div class="stack-pills">
-            <span>JavaScript</span><span>React</span><span>Node.js</span><span>Python</span><span>SQL</span><span>Pandas</span><span>Streamlit</span><span>Plotly</span><span>Gemini AI</span><span>SPSS</span><span>Excel</span><span>Google Cloud</span>
-          </div>
+        <div class="hero-stage">
+          <figure class="portrait-card">
+            <div class="portrait-frame">
+              <img src="./assets/helmi-illustration.png" alt="Illustrated portrait of Helmi Tubaila" width="640" height="640" fetchpriority="high">
+            </div>
+            <figcaption class="portrait-caption">
+              <div>
+                <strong>Helmi Tubaila</strong>
+                <span>Systems Engineering &amp; Data Analysis</span>
+              </div>
+              <span class="caption-badge">Remote &amp; On-site</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
-    <section class="contact" id="contact">
-      <p class="section-tag">GET IN TOUCH</p>
-      <h2>Have a project<br>worth building?</h2>
-      <p>Available for freelance systems, data analysis, and remote collaborations worldwide.</p>
-      <div class="contact-actions"><a href="#work">Review projects ↑</a><a class="contact-secondary" href="#top">Back to top</a></div>
+
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 / SELECTED WORK</p>
+            <h2 id="work-title">Proof in the projects.</h2>
+          </div>
+          <p class="section-sub">
+            Client systems, institutional data pipelines, and operational prototypes — each built around real workflows and documented at its actual scope.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 01: Sales Manager -->
+          <article class="project-card project-featured" aria-labelledby="proj-sales">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="project-type">Client Project · Business Systems</span>
+              </div>
+              <h3 id="proj-sales">Sales Manager — From orders to answers</h3>
+              <p>
+                A full-stack sales and accounting system built as the solo developer for daily retail operations. Arabic orders from text or product images flow through an AI-assisted Telegram bot into a React dashboard managing customer balances, debts, invoices, and profitability reporting.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Gemini AI</li>
+                <li>Telegram Bot API</li>
+                <li>Google Cloud</li>
+              </ul>
+              <div class="project-footer">
+                <a class="project-action" href="mailto:hilmi.tbailahh@gmail.com?subject=Inquiry%20about%20Sales%20Manager">Ask about this system <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+
+            <div class="project-preview preview-emerald" aria-label="Illustrative preview of the Sales Manager interface">
+              <div class="ui-window">
+                <div class="ui-bar">
+                  <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="ui-title">Sales Manager · Retail Operations</span>
+                  <span class="ui-pill">Telegram Bot Connected</span>
+                </div>
+                <div class="ui-body ui-split">
+                  <aside class="ui-sidebar" aria-hidden="true">
+                    <strong>Sales.</strong>
+                    <span class="active">Overview</span>
+                    <span>Orders</span>
+                    <span>Customers</span>
+                    <span>Debts &amp; Ledger</span>
+                    <span>Invoices</span>
+                  </aside>
+                  <div class="ui-content">
+                    <div class="ui-stat-grid">
+                      <div class="ui-stat">
+                        <small>ORDER CAPTURE</small>
+                        <strong>Arabic Text &amp; Image</strong>
+                        <span>Parsed via AI bot</span>
+                      </div>
+                      <div class="ui-stat">
+                        <small>ACCOUNTS</small>
+                        <strong>Customer Ledger</strong>
+                        <span>Balances &amp; receivables</span>
+                      </div>
+                      <div class="ui-stat">
+                        <small>ANALYTICS</small>
+                        <strong>Net Profitability</strong>
+                        <span>Per-item &amp; daily margins</span>
+                      </div>
+                    </div>
+                    <div class="ui-pipeline" aria-hidden="true">
+                      <span>Telegram Order</span>
+                      <i>→</i>
+                      <span>AI Extraction</span>
+                      <i>→</i>
+                      <span>Review &amp; Invoice</span>
+                      <i>→</i>
+                      <span>Ledger Update</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Electoral Promises Index -->
+          <article class="project-card project-featured" aria-labelledby="proj-promises">
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-num">02</span>
+                <span class="project-type">Tahaqaq / Rasid Palestine Network · Data &amp; AI</span>
+              </div>
+              <h3 id="proj-promises">Electoral Promises Index &amp; Monitor</h3>
+              <p>
+                Built Python data pipelines and AI-assisted verification workflows for the Electoral Monitor and Electoral Promises Index. The platform structures, cross-checks, and tracks 1,722 electoral promises to support evidence-based institutional reporting.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Data Pipelines</li>
+                <li>AI Verification</li>
+                <li>Structured Reporting</li>
+              </ul>
+              <div class="project-footer">
+                <a class="project-action" href="#contact">Discuss a data pipeline project <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+
+            <div class="project-preview preview-blue" aria-label="Illustrative preview of the Electoral Promises Index">
+              <div class="ui-window">
+                <div class="ui-bar">
+                  <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="ui-title">Electoral Monitor · Verification Pipeline</span>
+                  <span class="ui-pill">Evidence Index</span>
+                </div>
+                <div class="ui-body">
+                  <div class="data-highlight">
+                    <div>
+                      <small>ELECTORAL PROMISES INDEX</small>
+                      <strong class="big-metric">1,722</strong>
+                      <span>Promises structured, categorized &amp; tracked with verification evidence</span>
+                    </div>
+                    <div class="bar-chart" aria-hidden="true">
+                      <i style="height:52%"></i>
+                      <i style="height:74%"></i>
+                      <i style="height:60%"></i>
+                      <i style="height:88%"></i>
+                      <i style="height:68%"></i>
+                      <i class="bar-accent" style="height:100%"></i>
+                      <i style="height:80%"></i>
+                    </div>
+                  </div>
+                  <div class="ui-pipeline" aria-hidden="true">
+                    <span>Raw Statements</span>
+                    <i>→</i>
+                    <span>Python Cleaning</span>
+                    <i>→</i>
+                    <span>AI Verification</span>
+                    <i>→</i>
+                    <span>Public Index</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2x2 Grid for Projects 03, 04, 05, 06 -->
+          <div class="projects-grid">
+            <!-- Project 03: Store Health Analyzer -->
+            <article class="project-card" aria-labelledby="proj-store">
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">03</span>
+                  <span class="project-type">Retail Data Analysis</span>
+                </div>
+                <h3 id="proj-store">Store Health Analyzer</h3>
+                <p>
+                  A Streamlit analytics application for technology retailers combining sales, product performance, profitability checks, and RFM customer segmentation into interactive charts. Includes sample data for reproducible testing.
+                </p>
+                <div class="mini-preview" aria-hidden="true">
+                  <div class="mini-metric"><span>Revenue</span><strong>Sales Trends</strong></div>
+                  <div class="mini-metric"><span>Margins</span><strong>Profitability</strong></div>
+                  <div class="mini-metric"><span>RFM Model</span><strong>Customer Segments</strong></div>
+                </div>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Python</li>
+                  <li>Streamlit</li>
+                  <li>Pandas</li>
+                  <li>Plotly</li>
+                </ul>
+                <div class="project-footer">
+                  <a class="project-action" href="https://drive.google.com/drive/folders/1ojFTGE3Hnv2kjaJTwAdy5I4-WF64X9cZ" target="_blank" rel="noopener noreferrer">View source files <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 04: Exam Scheduler -->
+            <article class="project-card" aria-labelledby="proj-exam">
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">04</span>
+                  <span class="project-type">University Operations</span>
+                </div>
+                <h3 id="proj-exam">University Exam Scheduler</h3>
+                <p>
+                  An operational scheduling tool that imports student, course, and room data directly from Excel spreadsheets, generates conflict-free timetables, manages room capacities, and exports clean schedules back to Excel.
+                </p>
+                <div class="mini-preview" aria-hidden="true">
+                  <div class="mini-metric"><span>Input</span><strong>Excel Import</strong></div>
+                  <div class="mini-metric"><span>Engine</span><strong>Conflict Check</strong></div>
+                  <div class="mini-metric"><span>Output</span><strong>Room Timetable</strong></div>
+                </div>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>JavaScript</li>
+                  <li>HTML / CSS</li>
+                  <li>Excel Data Processing</li>
+                  <li>Scheduling Logic</li>
+                </ul>
+                <div class="project-footer">
+                  <a class="project-action" href="https://drive.google.com/drive/folders/19QxYFHviE0UBORYlKW73SlY4woCrT_hp" target="_blank" rel="noopener noreferrer">View source files <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 05: FurnAI -->
+            <article class="project-card" aria-labelledby="proj-furnai">
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">05</span>
+                  <span class="project-type">Graduation Project · ERP &amp; BI</span>
+                </div>
+                <h3 id="proj-furnai">FurnAI — Manufacturing ERP Concept</h3>
+                <p>
+                  Designed an integrated furniture manufacturing and ERP system connecting e-commerce orders, inventory, bill of materials (BOM), shop-floor production workflows, an AI assistant, and BI dashboards with RFM analysis.
+                </p>
+                <div class="mini-preview" aria-hidden="true">
+                  <div class="mini-metric"><span>01</span><strong>Orders &amp; BOM</strong></div>
+                  <div class="mini-metric"><span>02</span><strong>Production Flow</strong></div>
+                  <div class="mini-metric"><span>03</span><strong>BI &amp; RFM Insight</strong></div>
+                </div>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>ERP Architecture</li>
+                  <li>Inventory &amp; BOM</li>
+                  <li>Business Intelligence</li>
+                  <li>RFM Analysis</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 06: CheckTech & Student Activities -->
+            <article class="project-card" aria-labelledby="proj-checktech">
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-num">06</span>
+                  <span class="project-type">Verification &amp; Campus Systems</span>
+                </div>
+                <h3 id="proj-checktech">CheckTech &amp; Student Activities Archive</h3>
+                <p>
+                  Developed news and rumor verification functionality for the CheckTech platform at Tahaqaq, alongside an administrative system for managing, tracking, and archiving student activities at An-Najah National University.
+                </p>
+                <div class="mini-preview" aria-hidden="true">
+                  <div class="mini-metric"><span>CheckTech</span><strong>Verification Workflows</strong></div>
+                  <div class="mini-metric"><span>An-Najah</span><strong>Activity Archiving</strong></div>
+                  <div class="mini-metric"><span>Operations</span><strong>Process Automation</strong></div>
+                </div>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>Web Systems</li>
+                  <li>Digital Verification</li>
+                  <li>Administrative Automation</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section capabilities-section" id="capabilities" aria-labelledby="cap-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02 / THE TOOLKIT</p>
+            <h2 id="cap-title">From messy spreadsheets to working software.</h2>
+          </div>
+          <p class="section-sub">
+            I combine software development with business process and data analysis so the final tool fits how people actually work.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01 / SYSTEMS &amp; WEB</span>
+            <h3>Build operational software</h3>
+            <p>Full-stack web applications, internal dashboards, and automated workflows that replace scattered manual steps.</p>
+            <ul class="tag-list">
+              <li>JavaScript (ES6+)</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>REST APIs</li>
+              <li>Firebase</li>
+              <li>HTML5 &amp; Modern CSS</li>
+              <li>ERP &amp; Inventory Flows</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02 / DATA &amp; AI</span>
+            <h3>Turn data into decisions</h3>
+            <p>Cleaning, structuring, and analyzing operational or public datasets with reproducible Python pipelines and AI tools.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Pandas &amp; NumPy</li>
+              <li>SQL</li>
+              <li>Streamlit</li>
+              <li>Plotly</li>
+              <li>Gemini AI Integration</li>
+              <li>SPSS &amp; Advanced Excel</li>
+              <li>RFM Segmentation</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03 / DELIVERY &amp; OPS</span>
+            <h3>Ship and keep it running</h3>
+            <p>Cloud deployment, clear technical documentation, and direct communication with stakeholders and end users.</p>
+            <ul class="tag-list">
+              <li>Google Cloud</li>
+              <li>AWS EC2</li>
+              <li>Git &amp; GitHub</li>
+              <li>Process Mapping</li>
+              <li>System Documentation</li>
+              <li>Bilingual (AR / EN)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 / EXPERIENCE</p>
+            <h2 id="exp-title">The path so far.</h2>
+          </div>
+          <p class="section-sub">
+            Hands-on work across software development, AI verification, university administration, and operations.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-period">2025 — Present</div>
+            <div class="timeline-role">
+              <h3>Junior Developer &amp; AI Specialist</h3>
+              <span>Tahaqaq / Rasid Palestine Network</span>
+            </div>
+            <p class="timeline-desc">
+              Building Python data pipelines, AI-assisted verification tools, electoral promise tracking systems, and analytical reports.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">2025</div>
+            <div class="timeline-role">
+              <h3>Public Relations Intern</h3>
+              <span>An-Najah National University</span>
+            </div>
+            <p class="timeline-desc">
+              Supported institutional communication and built administrative process automation tools for university activities.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">2024 — 2025</div>
+            <div class="timeline-role">
+              <h3>Procurement &amp; Event Coordination</h3>
+              <span>Supplier Liaison &amp; Purchasing</span>
+            </div>
+            <p class="timeline-desc">
+              Managed requirements gathering, supplier negotiations, purchasing workflows, and cross-team coordination for events.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period">2024 — 2025</div>
+            <div class="timeline-role">
+              <h3>Ana Jawwal 14 Program</h3>
+              <span>Participant</span>
+            </div>
+            <p class="timeline-desc">
+              Project coordination, reporting, digital communication, and marketing initiatives.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="section-kicker">04 / ABOUT ME</p>
+          <h2 id="about-title">Curious by nature. Practical by choice.</h2>
+          <p>
+            I’m <strong>Helmi Tubaila</strong>, a Management Information Systems graduate from An-Najah National University in Nablus, Palestine. My work sits at the intersection of software engineering, data analysis, and real-world business operations.
+          </p>
+          <p>
+            Having worked both inside technical codebases and on the ground with suppliers, university departments, and fact-checking teams, I build software that solves the actual bottleneck rather than adding complexity.
+          </p>
+        </div>
+
+        <div class="about-facts">
+          <div class="fact-row">
+            <span class="fact-label">EDUCATION</span>
+            <strong>B.Sc. in Management Information Systems (2025)</strong>
+            <span>An-Najah National University · Nablus, Palestine</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">LEADERSHIP</span>
+            <strong>Founding President</strong>
+            <span>Student Association for Sustainable Development at An-Najah</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">TRAINING</span>
+            <strong>Continuous Learning</strong>
+            <span>Python Programming (Engineers Without Borders) · Communication Skills (Jawwal) · German A1</span>
+          </div>
+          <div class="fact-row">
+            <span class="fact-label">LANGUAGES</span>
+            <strong>Arabic (Native) · English (Professional) · German (A1)</strong>
+            <span>Based in Nablus, Palestine · Collaborating worldwide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-kicker">05 / GET IN TOUCH</p>
+          <h2 id="contact-title">Have a project or workflow worth improving?</h2>
+          <p class="contact-lead">
+            I’m available for freelance business systems, data analysis projects, and remote engineering roles. Reach out directly by email or download my CV.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-light" href="mailto:hilmi.tbailahh@gmail.com?subject=Project%20inquiry%20for%20Helmi">hilmi.tbailahh@gmail.com <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline-light" href="./assets/Helmi-Tubaila-CV.pdf" download>Download CV (PDF) <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-outline-light" href="https://github.com/helmitbaileh" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
-  <footer><span>Helmi Tubaila</span><span>Palestine · Working worldwide</span><span>© <span id="year">2026</span></span></footer>
 
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>Helmi Tubaila</strong> · Software &amp; Data</span>
+      <span>Nablus, Palestine · Working worldwide</span>
+      <span>© <span id="year">2026</span> Helmi Tubaila</span>
+    </div>
+  </footer>
 </body>
 </html>
